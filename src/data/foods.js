@@ -1,0 +1,43 @@
+export const FOOD_DATABASE = [
+  { id: 'f1', name: 'Oatmeal', calories: 154, protein: 5, carbs: 27, fat: 3, serving: '100g', category: 'Breakfast' },
+  { id: 'f2', name: 'Scrambled Eggs (2)', calories: 182, protein: 12, carbs: 1, fat: 14, serving: '2 eggs', category: 'Breakfast' },
+  { id: 'f3', name: 'Whole Wheat Toast', calories: 75, protein: 3, carbs: 13, fat: 1, serving: '1 slice', category: 'Breakfast' },
+  { id: 'f4', name: 'Banana', calories: 105, protein: 1, carbs: 27, fat: 0, serving: '1 medium', category: 'Breakfast' },
+  { id: 'f5', name: 'Greek Yogurt', calories: 100, protein: 17, carbs: 6, fat: 0, serving: '200g', category: 'Breakfast' },
+  { id: 'f6', name: 'Granola', calories: 120, protein: 3, carbs: 20, fat: 4, serving: '30g', category: 'Breakfast' },
+  { id: 'f7', name: 'Smoothie (Fruit)', calories: 230, protein: 5, carbs: 48, fat: 3, serving: '1 glass', category: 'Breakfast' },
+  { id: 'f8', name: 'Pancakes (2)', calories: 180, protein: 5, carbs: 30, fat: 5, serving: '2 pcs', category: 'Breakfast' },
+
+  { id: 'f9', name: 'Grilled Chicken Breast', calories: 284, protein: 53, carbs: 0, fat: 6, serving: '200g', category: 'Lunch' },
+  { id: 'f10', name: 'Brown Rice', calories: 216, protein: 5, carbs: 45, fat: 2, serving: '1 cup', category: 'Lunch' },
+  { id: 'f11', name: 'Mixed Salad', calories: 50, protein: 2, carbs: 10, fat: 0, serving: '1 bowl', category: 'Lunch' },
+  { id: 'f12', name: 'Chicken Wrap', calories: 350, protein: 28, carbs: 30, fat: 12, serving: '1 wrap', category: 'Lunch' },
+  { id: 'f13', name: 'Turkey Sandwich', calories: 290, protein: 24, carbs: 33, fat: 7, serving: '1 sandwich', category: 'Lunch' },
+  { id: 'f14', name: 'Vegetable Stir Fry', calories: 180, protein: 8, carbs: 25, fat: 7, serving: '1 cup', category: 'Lunch' },
+  { id: 'f15', name: 'Quinoa Bowl', calories: 220, protein: 8, carbs: 39, fat: 4, serving: '1 cup', category: 'Lunch' },
+  { id: 'f16', name: 'Lentil Soup', calories: 180, protein: 12, carbs: 30, fat: 2, serving: '1 bowl', category: 'Lunch' },
+  { id: 'f17', name: 'Pasta with Marinara', calories: 320, protein: 10, carbs: 55, fat: 6, serving: '1 plate', category: 'Lunch' },
+  { id: 'f18', name: 'Caesar Salad', calories: 280, protein: 20, carbs: 15, fat: 18, serving: '1 bowl', category: 'Lunch' },
+
+  { id: 'f19', name: 'Salmon Fillet', calories: 367, protein: 40, carbs: 0, fat: 22, serving: '200g', category: 'Dinner' },
+  { id: 'f20', name: 'Steak (Lean)', calories: 350, protein: 52, carbs: 0, fat: 15, serving: '200g', category: 'Dinner' },
+  { id: 'f21', name: 'Baked Potato', calories: 161, protein: 4, carbs: 37, fat: 0, serving: '1 medium', category: 'Dinner' },
+  { id: 'f22', name: 'Steamed Broccoli', calories: 55, protein: 4, carbs: 11, fat: 1, serving: '1 cup', category: 'Dinner' },
+  { id: 'f23', name: 'Grilled Fish', calories: 200, protein: 35, carbs: 0, fat: 6, serving: '200g', category: 'Dinner' },
+  { id: 'f24', name: 'Roasted Chicken', calories: 335, protein: 45, carbs: 0, fat: 16, serving: '200g', category: 'Dinner' },
+  { id: 'f25', name: 'Sweet Potato', calories: 180, protein: 4, carbs: 41, fat: 0, serving: '1 medium', category: 'Dinner' },
+  { id: 'f26', name: 'Tofu Stir Fry', calories: 170, protein: 14, carbs: 12, fat: 9, serving: '1 cup', category: 'Dinner' },
+  { id: 'f27', name: 'Shrimp (Grilled)', calories: 170, protein: 36, carbs: 1, fat: 2, serving: '200g', category: 'Dinner' },
+  { id: 'f28', name: 'Vegetable Curry', calories: 250, protein: 8, carbs: 30, fat: 12, serving: '1 cup', category: 'Dinner' },
+
+  { id: 'f29', name: 'Apple', calories: 95, protein: 0, carbs: 25, fat: 0, serving: '1 medium', category: 'Snacks' },
+  { id: 'f30', name: 'Almonds (Handful)', calories: 164, protein: 6, carbs: 6, fat: 14, serving: '28g', category: 'Snacks' },
+  { id: 'f31', name: 'Protein Shake', calories: 120, protein: 24, carbs: 3, fat: 1, serving: '1 scoop', category: 'Snacks' },
+  { id: 'f32', name: 'Dark Chocolate', calories: 170, protein: 2, carbs: 13, fat: 12, serving: '30g', category: 'Snacks' },
+  { id: 'f33', name: 'Mixed Nuts', calories: 173, protein: 5, carbs: 6, fat: 16, serving: '30g', category: 'Snacks' },
+  { id: 'f34', name: 'Cottage Cheese', calories: 90, protein: 14, carbs: 4, fat: 3, serving: '100g', category: 'Snacks' },
+  { id: 'f35', name: 'Rice Cakes (2)', calories: 70, protein: 2, carbs: 15, fat: 1, serving: '2 pcs', category: 'Snacks' },
+  { id: 'f36', name: 'Hummus with Veggies', calories: 140, protein: 5, carbs: 15, fat: 8, serving: '100g', category: 'Snacks' },
+];
+
+export const FOOD_CATEGORIES = ['Breakfast', 'Lunch', 'Dinner', 'Snacks'];
